@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog version="2026.10" store="Amman Downtown">
+  <category id="laptops" title="Laptops">
+    <product id="P-1001" sku="LNV-T14">
+      <name>Lenovo ThinkPad T14</name>
+      <price currency="JOD">899.00</price>
+      <stock>12</stock>
+      <tags>
+        <tag>business</tag>
+        <tag>14-inch</tag>
+      </tags>
+    </product>
+    <product id="P-1002" sku="DEL-XPS13">
+      <name>Dell XPS 13</name>
+      <price currency="JOD">1150.00</price>
+      <stock>4</stock>
+      <tags>
+        <tag>ultrabook</tag>
+      </tags>
+    </product>
+    <product id="P-1003" sku="ASU-ZB14">
+      <name>ASUS Zenbook 14</name>
+      <price currency="JOD">760.00</price>
+      <stock>0</stock>
+      <tags>
+        <tag>oled</tag>
+      </tags>
+    </product>
+  </category>
+  <category id="phones" title="Phones">
+    <product id="P-2001" sku="SAM-S25">
+      <name>Samsung Galaxy S25</name>
+      <price currency="JOD">699.00</price>
+      <stock>30</stock>
+    </product>
+    <product id="P-2002" sku="APL-IP16">
+      <name>iPhone 16</name>
+      <price currency="JOD">799.00</price>
+      <stock>18</stock>
+    </product>
+  </category>
+</catalog>
